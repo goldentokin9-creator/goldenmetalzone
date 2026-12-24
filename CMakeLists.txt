@@ -12,7 +12,7 @@ FetchContent_MakeAvailable(JUCE)
 
 FetchContent_Declare(asiosdk
     GIT_REPOSITORY https://github.com/audiosdk/asio.git
-    GIT_TAG master)
+    GIT_TAG main
 FetchContent_GetProperties(asiosdk)
 if(NOT asiosdk_POPULATED)
     FetchContent_Populate(asiosdk)
